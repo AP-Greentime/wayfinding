@@ -1,0 +1,10 @@
+// Cloudflare settings: publish the static site in ./public as the "wayfinding" Worker.
+{
+  "name": "wayfinding",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

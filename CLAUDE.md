@@ -1,13 +1,13 @@
 # Greentime Wayfinding site
 
-The source for Greentime's AI Wayfinding site (planned address: learn.greentime.ai). Plain static HTML and CSS, no build step. Cloudflare Pages publishes the `main` branch automatically on every push.
+The source for Greentime's AI Wayfinding site (planned address: learn.greentime.ai). Plain static HTML and CSS in `public/`, no build step. A Cloudflare Worker (settings in `wrangler.jsonc`, account: greentimeai@gmail.com) publishes the `main` branch automatically on every push.
 
 ## How it's organized
 
-- `index.html`: the landing page. One question ("What do you want to protect?") and Greentime's five commitments as doors, using the exact questions from greentime.ai/our-team.
-- `thinking/`: the human thinking door, the first module (cognition, for Shelburne Farms reviewers first).
-- `assets/site.css`: shared styles. Brand: paper #F9F2DC, green #2A7B4E, forest #465E30, gold #E6CA4B, Open Sans with Caveat for handwritten accents.
-- `assets/img/`: Greentime watercolor art, resized for the web.
+- `public/index.html`: the landing page. One question ("What do you want to protect?") and Greentime's five commitments as doors, using the exact questions from greentime.ai/our-team.
+- `public/thinking/`: the human thinking door, the first module (cognition, for Shelburne Farms reviewers first).
+- `public/assets/site.css`: shared styles. Brand: paper #F9F2DC, green #2A7B4E, forest #465E30, gold #E6CA4B, Open Sans with Caveat for handwritten accents.
+- `public/assets/img/`: Greentime watercolor art, resized for the web.
 
 ## Rules
 
