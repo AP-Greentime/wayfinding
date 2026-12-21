@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How do we keep our minds strong? | Greentime Wayfinding</title>
+<meta name="description" content="A 10-minute, no-login module on AI and human thinking, from Greentime.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+<a href="/">← What do you want to protect?</a>
+<a href="https://www.greentime.ai">Greentime home</a>
+</header>
+
+<main>
+<section class="hero" style="gap: 32px">
+<img src="/assets/img/lantern.png" alt="Watercolor lantern" style="flex: 0 0 auto; width: 120px">
+<div>
+<p class="eyebrow">Prioritizing human thinking</p>
+<h1 style="font-size: clamp(32px, 5vw, 48px)">How do we keep our minds strong?</h1>
+<p class="lede" style="font-size: 18px">About 10 minutes. No login. You'll do a little thinking before we show you any research, because that's how it sticks.</p>
+</div>
+</section>
+
+<ol class="steps" aria-label="The five steps">
+<li class="now" aria-current="step"><span>STEP 1</span><b>Try this first</b></li>
+<li><span>STEP 2</span><b>Name what's at risk</b></li>
+<li><span>STEP 3</span><b>Weigh a real case</b></li>
+<li><span>STEP 4</span><b>Pick a practice</b></li>
+<li><span>STEP 5</span><b>What stuck?</b></li>
+</ol>
+
+<section class="panel">
+<div class="main">
+<p class="hand" style="font-size: 30px">Try this first</p>
+<h2>How many words can you make in 60 seconds?</h2>
+<p>Use these letters. Words of four letters or more. No help, just you.</p>
+<div class="tiles" aria-label="Letters: W, A, T, E, R, S, H, E, D">
+<span>W</span><span>A</span><span>T</span><span>E</span><span>R</span><span>S</span><span>H</span><span>E</span><span>D</span>
+</div>
+<label for="words">Your words</label>
+<textarea id="words" rows="3" placeholder="Start the clock, then type your words here"></textarea>
+<div class="row">
+<button class="btn" id="start" type="button">Start the clock</button>
+<span class="clock" id="clock" aria-live="polite">1:00</span>
+</div>
+<p id="count" class="hidden" aria-live="polite"></p>
+</div>
+
+<aside class="callout" id="after">
+<p class="hand">After the clock stops</p>
+<p>An AI could have listed every word in a second. Would that have been better?</p>
+<p class="small">Hold that thought. It's the question this whole module is about.</p>
+</aside>
+</section>
+</main>
+
+</div>
+
+<script>
+(function () {
+  var start = document.getElementById('start');
+  var clock = document.getElementById('clock');
+  var words = document.getElementById('words');
+  var count = document.getElementById('count');
+  var timer = null;
+
+  function show(s) {
+    clock.textContent = Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+  }
+
+  function finish() {
+    clearInterval(timer);
+    timer = null;
+    words.disabled = true;
+    var list = words.value.split(/[\s,]+/).filter(function (w) { return w.length >= 4; });
+    count.textContent = 'Time. You found ' + list.length + (list.length === 1 ? ' word' : ' words') + '. How did that feel?';
+    count.classList.remove('hidden');
+    start.textContent = 'Try again';
+    start.disabled = false;
+  }
+
+  start.addEventListener('click', function () {
+    var left = 60;
+    words.value = '';
+    words.disabled = false;
+    words.focus();
+    count.classList.add('hidden');
+    start.disabled = true;
+    show(left);
+    timer = setInterval(function () {
+      left -= 1;
+      show(left);
+      if (left <= 0) finish();
+    }, 1000);
+  });
+})();
+</script>
+</body>
+</html>
