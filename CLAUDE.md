@@ -1,6 +1,6 @@
 # Greentime Wayfinding site
 
-The source for Greentime's AI Wayfinding site (planned address: learn.greentime.ai). Plain static HTML and CSS in `public/`, no build step. A Cloudflare Worker (settings in `wrangler.jsonc`, account: greentimeai@gmail.com) publishes the `main` branch automatically on every push.
+The source for Greentime's AI Wayfinding site (https://wayfinding.greentime.ai). Plain static HTML and CSS in `public/`, no build step. A Cloudflare Worker (settings in `wrangler.jsonc`, account: greentimeai@gmail.com) publishes the `main` branch automatically on every push.
 
 ## How it's organized
 
