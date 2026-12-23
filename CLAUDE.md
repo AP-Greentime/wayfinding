@@ -5,7 +5,8 @@ The source for Greentime's AI Wayfinding site (https://wayfinding.greentime.ai).
 ## How it's organized
 
 - `public/index.html`: the landing page. One question ("What do you want to protect?") and Greentime's five commitments as doors, using the exact questions from greentime.ai/our-team.
-- `public/thinking/`: the human thinking door, the first module (cognition, for Shelburne Farms reviewers first).
+- `public/thinking/`: the human thinking door, the first module (cognition, for Shelburne Farms reviewers first). Six short pages in one file: start, memory, persistence, judgment, creativity, and lookout. Text follows the rule of three: three paragraphs, three sentences at most, with research in a callout after the story.
+- `public/assets/thinking.css` and `thinking.js`: the lesson's styles and behavior. Nothing typed on the page is saved or sent.
 - `public/assets/site.css`: shared styles. Brand: paper #F9F2DC, green #2A7B4E, forest #465E30, gold #E6CA4B, Open Sans with Caveat for handwritten accents.
 - `public/assets/img/`: Greentime watercolor art, resized for the web.
 
