@@ -4,14 +4,15 @@ The source for Greentime's AI Wayfinding site (https://wayfinding.greentime.ai).
 
 ## How it's organized
 
-- `public/index.html`: the landing page. One question ("What do you want to protect?") and Greentime's five commitments as doors, using the exact questions from greentime.ai/our-team.
-- `public/thinking/`: the human thinking door, the first module (cognition, for Shelburne Farms reviewers first). Six short pages in one file: start, memory, persistence, judgment, creativity, and lookout. Text follows the rule of three: three paragraphs, three sentences at most, with research in a callout after the story.
-- `public/assets/thinking.css` and `thinking.js`: the lesson's styles and behavior. Nothing typed on the page is saved or sent.
-- `public/assets/site.css`: shared styles. Brand: paper #F9F2DC, green #2A7B4E, forest #465E30, gold #E6CA4B, Open Sans with Caveat for handwritten accents.
+- `public/index.html`: the landing page, "AI Wayfinding," with three ways in and "Why wayfinding?"
+- `public/doors/`: "What do you want to protect?" Greentime's five commitments as doors, using the exact questions from greentime.ai/our-team.
+- `public/thinking/`: the journey "Protecting human thinking," one folder per stop: start (`index.html`), memory, persistence, judgment, creativity, and lookout.
+- `public/assets/journey.js`: runs the journey pages. What people type is saved in their own browser only, so the Lookout can give it back. Nothing is sent.
+- `public/_redirects`: forwards the old review address, `/new/`, to the site.
+- The version from before the December 30, 2026 rebuild is saved as the git tag `before-december-rebuild`.
+- `public/assets/site.css`: styles for the 404 page. The other pages carry their own styles. Brand: paper #F9F2DC, green #2A7B4E, forest #465E30, gold #E6CA4B, Open Sans with Caveat for handwritten accents.
 - `public/assets/img/`: Greentime watercolor art, resized for the web.
 
-- `public/new/`: the December 2026 rebuild, live for review and hidden from search engines (`noindex`). Landing page, five doors (`doors/`), and the journey "Protecting human thinking" (`thinking/`, one folder per stop). When Andrew and Michael both approve, move it to the root: replace `/new/` with `/` in the links and remove the `noindex` line.
-- `public/assets/journey.js`: runs the rebuilt pages. What people type is saved in their own browser only, so the Lookout can give it back. Nothing is sent.
 
 ## Rules
 

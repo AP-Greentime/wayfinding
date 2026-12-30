@@ -4,102 +4,191 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Protecting human thinking | Greentime</title>
-<meta name="description" content="How AI may affect memory, persistence, judgment, and creativity, with ways to keep each one strong.">
+<meta name="description" content="A short learning journey about AI and memory, persistence, judgment, and creativity.">
+<link rel="icon" href="/assets/img/mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/thinking.css">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&amp;family=Caveat:wght@700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F9F2DC}
+a{color:#2A7B4E}a:hover{color:#465E30}
+.eb{margin:0 0 6px;font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#465E30}
+.h{margin:0 0 14px;font-size:38px;line-height:1.15;color:#2A7B4E}
+.p{margin:0 0 14px;font-size:18px;line-height:1.65;max-width:760px}
+.q{margin:0 0 14px;font-size:16px;line-height:1.6;max-width:760px}
+.know{margin:0;font-size:15px;line-height:1.55;color:#5E5E52;max-width:760px}
+.try{margin-top:22px;border:1.6px solid #55554A;border-radius:120px 14px 110px 16px/14px 80px 16px 90px;background:#FFFDF6}
+.tryh{width:100%;display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:18px 24px;border:none;background:transparent;font:inherit;color:inherit;cursor:pointer}
+.tryb{padding:4px 24px 26px}
+.hand{margin:0;font-family:'Caveat',cursive;font-size:29px;line-height:1.2;color:#465E30}
+.pill{min-height:44px;display:flex;align-items:center;padding:0 22px;border-radius:999px;background:#E6CA4B;color:#333;font-size:15px;font-weight:700}
+.act{min-height:46px;padding:0 20px;border:2px solid #2A7B4E;border-radius:999px;background:#FFFDF6;color:#2A7B4E;font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px}
+.in{font:inherit;font-size:16px;padding:12px;border:1px solid #D6DDC6;border-radius:10px;background:#fff;box-sizing:border-box}
+.lead{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:flex-start}.txt{flex:999 1 520px;min-width:0;max-width:760px}
+.art{flex:1 1 240px;min-width:0;max-width:300px;height:auto;margin:44px auto 0}.art.big{max-width:500px;flex-basis:440px;margin-top:10px}.txt.nar{flex-basis:480px;max-width:600px}
+.lab{margin:0 0 8px;font-size:15px;font-weight:700;color:#465E30}.two{display:flex;flex-wrap:wrap;gap:20px 32px}.two>div{flex:1 1 320px;min-width:0}.two .ul{margin:0}
+.dot{display:block;background-size:contain;background-repeat:no-repeat;background-position:center}
+.d0{background-image:url(/assets/img/dot-d0.webp)}.d1{background-image:url(/assets/img/dot-d1.webp)}.d2{background-image:url(/assets/img/dot-d2.webp)}.d3{background-image:url(/assets/img/dot-d3.webp)}.d4{background-image:url(/assets/img/dot-d4.webp)}.d5{background-image:url(/assets/img/dot-d5.webp)}
+.map{position:sticky;top:0;z-index:5;background:#F9F2DC;padding:8px 0 6px}
+.mapin{position:relative;height:88px}
+.trail{position:absolute;left:0;top:0;width:100%;height:60px}
+.nd{position:absolute;top:0;width:96px;height:88px;margin-left:-48px;padding:0;border:none;background:transparent;font:inherit;cursor:pointer;text-decoration:none;display:block}
+.nb{position:absolute;left:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center}
+.nb .dot{width:28px;height:28px}.nd.ahead .dot{opacity:.42}.nd.here .dot{width:36px;height:36px}
+.ring{display:none;position:absolute;width:54px;height:54px}.nd.here .ring{display:block}
+.nl{position:absolute;left:0;right:0;bottom:0;text-align:center;font-size:14px;line-height:20px;font-weight:600;color:#5E5E52}.nd.here .nl{color:#2A7B4E;font-weight:700}.nd:hover .nl{color:#2A7B4E}
+.sp{position:absolute;opacity:.8}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+.foot>div:last-child{margin-left:auto}.fbn{display:inline-block;padding:8px 0;border:none;background:transparent;font:inherit;cursor:pointer;text-decoration:none}
+.go{display:flex;align-items:center;gap:10px;font-size:20px;color:#2A7B4E}.sg{display:block;height:132px;width:auto}.bk .sg{transform:scaleX(-1)}
+.hills{display:block;width:100%;height:60px;margin:36px 0 14px}
+button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #2A7B4E;outline-offset:3px;border-radius:8px}
+@media(max-width:760px){.nd{width:44px;margin-left:-22px}.nl{display:none}.nd.here .nl{display:block;left:-40px;right:-40px}.nb .dot{width:22px;height:22px}.nd.here .dot{width:30px;height:30px}.ring{width:44px;height:44px}.sp{display:none}.h{font-size:31px}.p{font-size:17px}.go{font-size:17px;gap:4px}.sg{height:96px}.art,.art.big{margin-top:0;max-width:260px}.wrapin{padding-left:20px!important;padding-right:20px!important}.tryh{padding:16px 18px}.tryb{padding:4px 18px 22px}}
+.cards{display:flex;flex-wrap:wrap;gap:16px}
+.tool{flex:1 1 260px;min-width:0;box-sizing:border-box;background:#FFFDF6;border:1px solid #E6DDC0;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:14px}
+.ts{margin:0;font-size:15px;line-height:1.6}
+.ul{margin:12px 0;padding-left:22px;font-size:16px;line-height:1.75;max-width:760px}
+.big{margin:16px 0 0;font-family:'Caveat',cursive;font-size:36px;color:#2A7B4E}
+.tile{width:48px;height:48px;border-radius:10px;background:#E3EAD5;display:flex;align-items:center;justify-content:center;font-size:23px;font-weight:700;color:#2A5B3C}
+.res{margin:6px 0 4px;background:#EEF2E3;border-radius:14px;padding:18px 22px;max-width:760px;box-sizing:border-box}
+.rl{margin:0 0 4px;font-size:14px;font-weight:700;color:#465E30}.rt{margin:0;font-size:15px;line-height:1.6;color:#4A4A40}
+.four{display:flex;flex-wrap:wrap;gap:14px;margin:20px 0 4px}
+.fb{box-sizing:border-box;text-decoration:none;flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:6px;text-align:left;padding:18px;background:#FFFDF6;border:1px solid #E6DDC0;border-radius:14px;font:inherit;font-size:15px;line-height:1.5;color:#333;cursor:pointer}.fb .dot{width:30px;height:30px}.fb b{font-size:18px;color:#2A7B4E}
+.prompt{white-space:pre-line;background:#fff;border:1px solid #D6DDC6;border-radius:10px;padding:18px;font-size:15px;line-height:1.6;max-width:760px;box-sizing:border-box}
+summary::-webkit-details-marker{display:none}
+.sitemenu a{display:block;padding:11px 20px;color:#333333;text-decoration:none;font-size:17px}
+.sitemenu a:hover,.sitemenu a:focus-visible{background:#F9F2DC;color:#2A7B4E}
+.hel{flex:1 1 440px;min-width:0;max-width:500px;margin:10px auto 0}.helimg{display:block;width:100%;height:auto}
+.flip{display:block;width:100%;max-width:330px;margin:18px auto 0;padding:0;border:none;background:transparent;font:inherit;cursor:pointer;perspective:900px}
+.fin{display:block;position:relative;height:116px;transition:transform .55s ease;transform-style:preserve-3d}.fin.over{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:12px 24px;text-align:center;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#FFFDF6;border:1.6px solid #55554A;border-radius:120px 14px 110px 16px/14px 80px 16px 90px;font-family:'Caveat',cursive;font-weight:700;font-size:30px;line-height:1.1;color:#465E30;text-wrap:balance}
+.face small{font-family:'Open Sans',sans-serif;font-size:13px;font-weight:600;color:#5E5E52}.face.back{transform:rotateY(180deg);background:#E6CA4B;color:#333}
+@media(prefers-reduced-motion:reduce){.fin{transition:none}}
+@media(max-width:760px){.hel{max-width:320px;margin-top:0}}
+.ask{margin-top:34px}.ask .four{margin:16px 0 0}
+.fb{border-width:2px}.fb:hover{border-color:#A9C28A}.fb.on{border-color:#2A7B4E;background:#fff}
+.fbt{display:flex;align-items:center;justify-content:space-between;min-height:30px}.yours{background:#E6CA4B;border-radius:999px;padding:3px 12px;font-size:13px;font-weight:700}
+.why{margin-top:22px;max-width:760px}
+.stakes{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px}
+.st{flex:1 1 280px;min-width:0;box-sizing:border-box;padding:20px 22px 8px;background:#FFFDF6;border:1px solid #E6DDC0;border-radius:14px}
+.st.mine{order:-1;flex-basis:100%;padding:24px 28px 12px;border:1.6px solid #55554A;border-radius:120px 14px 110px 16px/14px 80px 16px 90px}
+.sl{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-size:18px;color:#2A7B4E}.sl .dot{width:26px;height:26px}
+.st.mine .q{font-size:18px;line-height:1.65}
+.setup{margin:28px 0 0;font-size:20px;line-height:1.5;font-weight:700;color:#465E30}.stakes+.row{margin-top:16px}
+</style>
 </head>
 <body>
-<div style="background: #F9F2DC; font-family: 'Open Sans', sans-serif; color: #333333; min-height: 1100px">
+<noscript><p style="margin: 0; padding: 14px 20px; background: #E6CA4B; font-family: sans-serif">This page needs JavaScript turned on to work.</p></noscript>
+<div id="page">
+<div style="background: #F9F2DC; font-family: 'Open Sans', sans-serif; color: #333333; min-height: 900px">
 <div class="wrapin" style="max-width: 1200px; margin: 0 auto; padding: 18px 40px 48px; box-sizing: border-box">
-<header><a href="https://www.greentime.ai" style="font-size: 20px; font-weight: 700; text-decoration: none">Greentime</a></header>
+<header style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 6px 0 16px">
+<a href="https://www.greentime.ai" aria-label="Greentime.ai home" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #2A7B4E">
+<img src="/assets/img/mark.png" alt="" style="height: 54px; width: auto; display: block">
+<span style="font-family: 'Open Sans', sans-serif; font-size: 34px; line-height: 1; font-weight: 400">Greentime.ai</span>
+</a>
+<details style="position: relative">
+<summary aria-label="Menu" style="list-style: none; cursor: pointer; width: 56px; height: 56px; border-radius: 50%; background: #326A55; display: flex; align-items: center; justify-content: center">
+<svg width="26" height="20" viewBox="0 0 26 20" fill="none" stroke="#F9F2DC" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M1.5 2h23M1.5 10h23M1.5 18h23"></path></svg>
+</summary>
+<nav class="sitemenu" aria-label="Greentime site" style="position: absolute; right: 0; top: 66px; z-index: 10; width: 270px; background: #FFFFFF; border: 1px solid #E6DDC0; border-radius: 16px; padding: 10px 0; overflow: hidden; box-shadow: 0 8px 24px rgba(51,51,51,0.14)">
+<a href="https://www.greentime.ai">Home</a>
+<a href="https://www.greentime.ai/calculator">AI's Environmental Impact</a>
+<a href="/" style="font-weight: 700; color: #2A7B4E">AI Wayfinding</a>
+<a href="https://www.greentime.ai/copy-of-services">Work With Us</a>
+<a href="https://www.greentime.ai/our-team">About</a>
+<a href="https://www.greentime.ai/contact-8">Contact</a>
+</nav>
+</details>
+</header>
 <nav aria-label="Map" class="map"><div class="mapin">
-<svg class="trail" aria-hidden="true" viewBox="0 0 1000 60" preserveAspectRatio="none" fill="none"><path d="M0 41 C 15 36, 30 38, 45 36 C 90 29, 130 41, 175 31 C 215 23, 250 47, 305 37 C 340 31, 352 20, 368 22 C 385 25, 377 43, 363 39 C 350 34, 376 23, 435 29 C 480 34, 520 43, 565 36 C 610 29, 650 23, 695 31 C 716 35, 730 38, 744 34 C 754 28, 762 19, 770 14 C 774 17, 777 21, 781 23 C 789 15, 800 5, 808 3 C 814 8, 818 14, 825 17 C 838 25, 846 34, 862 36 C 895 40, 925 31, 955 36 C 975 40, 988 33, 1000 38" stroke="#3B3B34" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>
-<i class="dot d2 sp" style="left: 10.6%; top: 16px; width: 9px; height: 9px"></i><i class="dot d4 sp" style="left: 12.2%; top: 48px; width: 6px; height: 6px"></i><i class="dot d3 sp" style="left: 23.5%; top: 18px; width: 8px; height: 8px"></i><i class="dot d5 sp" style="left: 25.0%; top: 46px; width: 6px; height: 6px"></i><i class="dot d1 sp" style="left: 38.8%; top: 46px; width: 8px; height: 8px"></i><i class="dot d2 sp" style="left: 50.4%; top: 18px; width: 6px; height: 6px"></i><i class="dot d1 sp" style="left: 51.6%; top: 24px; width: 10px; height: 10px"></i><i class="dot d4 sp" style="left: 63.4%; top: 46px; width: 8px; height: 8px"></i><i class="dot d3 sp" style="left: 64.4%; top: 17px; width: 6px; height: 6px"></i><i class="dot d0 sp" style="left: 88.4%; top: 14px; width: 8px; height: 8px"></i><i class="dot d2 sp" style="left: 90.0%; top: 22px; width: 6px; height: 6px"></i><a class="nd" href="/" style="left: 4.50%"><span class="nb" style="top: 32px"><img src="/assets/img/door-small.png" alt="" style="width: 34px; height: 56px; display: block"></span><span class="nl">Doors</span></a><button data-class="c0" data-click="go0" data-aria-label="a0" style="left: 17.50%"><span class="nb" style="top: 31px"><i class="dot d0"></i><svg class="ring" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M33 4 C 14 2, 3 17, 5 32 C 7 49, 23 57, 37 54 C 52 50, 58 36, 54 22 C 50 9, 38 3, 25 7" stroke="#3B3B34" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="nl">Start</span></button><button data-class="c1" data-click="go1" data-aria-label="a1" style="left: 30.50%"><span class="nb" style="top: 37px"><i class="dot d1"></i><svg class="ring" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M33 4 C 14 2, 3 17, 5 32 C 7 49, 23 57, 37 54 C 52 50, 58 36, 54 22 C 50 9, 38 3, 25 7" stroke="#3B3B34" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="nl">Memory</span></button><button data-class="c2" data-click="go2" data-aria-label="a2" style="left: 43.50%"><span class="nb" style="top: 29px"><i class="dot d2"></i><svg class="ring" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M33 4 C 14 2, 3 17, 5 32 C 7 49, 23 57, 37 54 C 52 50, 58 36, 54 22 C 50 9, 38 3, 25 7" stroke="#3B3B34" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="nl">Persistence</span></button><button data-class="c3" data-click="go3" data-aria-label="a3" style="left: 56.50%"><span class="nb" style="top: 36px"><i class="dot d3"></i><svg class="ring" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M33 4 C 14 2, 3 17, 5 32 C 7 49, 23 57, 37 54 C 52 50, 58 36, 54 22 C 50 9, 38 3, 25 7" stroke="#3B3B34" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="nl">Judgment</span></button><button data-class="c4" data-click="go4" data-aria-label="a4" style="left: 69.50%"><span class="nb" style="top: 31px"><i class="dot d4"></i><svg class="ring" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M33 4 C 14 2, 3 17, 5 32 C 7 49, 23 57, 37 54 C 52 50, 58 36, 54 22 C 50 9, 38 3, 25 7" stroke="#3B3B34" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="nl">Creativity</span></button><button data-class="c5" data-click="go5" data-aria-label="a5" style="left: 82.50%"><span class="nb" style="top: 17px"><i class="dot d5"></i><svg class="ring" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M33 4 C 14 2, 3 17, 5 32 C 7 49, 23 57, 37 54 C 52 50, 58 36, 54 22 C 50 9, 38 3, 25 7" stroke="#3B3B34" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="nl">Lookout</span></button><a class="nd" href="/" style="left: 95.50%"><span class="nb" style="top: 32px"><img src="/assets/img/door-small.png" alt="" style="width: 34px; height: 56px; display: block"></span><span class="nl">Doors</span></a>
+<svg class="trail" aria-hidden="true" viewBox="0 0 1000 60" preserveAspectRatio="none" fill="none"><path d="M0 41 C 15 36, 30 38, 45 36 C 90 29, 130 41, 175 31 C 215 23, 250 47, 305 37 C 340 31, 352 20, 368 22 C 385 25, 377 43, 363 39 C 350 34, 376 23, 435 29 C 480 34, 520 43, 565 36 C 610 29, 650 23, 695 31 C 716 35, 730 38, 744 34 C 750 39, 755 45, 762 47 C 768 42, 774 37, 780 35 C 784 37, 787 40, 791 41 C 802 33, 814 23, 825 20 C 837 27, 846 42, 860 49 C 890 53, 925 36, 955 36 C 975 40, 988 33, 1000 38" stroke="#3B3B34" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>
+<i class="dot d2 sp" style="left: 10.6%; top: 16px; width: 9px; height: 9px"></i><i class="dot d4 sp" style="left: 12.2%; top: 48px; width: 6px; height: 6px"></i><i class="dot d3 sp" style="left: 23.5%; top: 18px; width: 8px; height: 8px"></i><i class="dot d5 sp" style="left: 25.0%; top: 46px; width: 6px; height: 6px"></i><i class="dot d1 sp" style="left: 38.8%; top: 46px; width: 8px; height: 8px"></i><i class="dot d2 sp" style="left: 50.4%; top: 18px; width: 6px; height: 6px"></i><i class="dot d1 sp" style="left: 51.6%; top: 24px; width: 10px; height: 10px"></i><i class="dot d4 sp" style="left: 63.4%; top: 46px; width: 8px; height: 8px"></i><i class="dot d3 sp" style="left: 64.4%; top: 17px; width: 6px; height: 6px"></i><i class="dot d0 sp" style="left: 88.4%; top: 14px; width: 8px; height: 8px"></i><i class="dot d2 sp" style="left: 90.0%; top: 22px; width: 6px; height: 6px"></i><a class="nd" href="/doors/" style="left: 4.50%"><span class="nb" style="top: 32px"><img src="/assets/img/door-small.png" alt="" style="width: 34px; height: 56px; display: block"></span><span class="nl">Doors</span></a><a class="nd here" href="/thinking/" aria-current="page" style="left: 17.50%"><span class="nb" style="top: 31px"><i class="dot d0"></i><svg class="ring" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M33 4 C 14 2, 3 17, 5 32 C 7 49, 23 57, 37 54 C 52 50, 58 36, 54 22 C 50 9, 38 3, 25 7" stroke="#3B3B34" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="nl">Start</span></a><a class="nd ahead" href="/thinking/memory/" style="left: 30.50%"><span class="nb" style="top: 37px"><i class="dot d1"></i><svg class="ring" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M33 4 C 14 2, 3 17, 5 32 C 7 49, 23 57, 37 54 C 52 50, 58 36, 54 22 C 50 9, 38 3, 25 7" stroke="#3B3B34" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="nl">Memory</span></a><a class="nd ahead" href="/thinking/persistence/" style="left: 43.50%"><span class="nb" style="top: 29px"><i class="dot d2"></i><svg class="ring" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M33 4 C 14 2, 3 17, 5 32 C 7 49, 23 57, 37 54 C 52 50, 58 36, 54 22 C 50 9, 38 3, 25 7" stroke="#3B3B34" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="nl">Persistence</span></a><a class="nd ahead" href="/thinking/judgment/" style="left: 56.50%"><span class="nb" style="top: 36px"><i class="dot d3"></i><svg class="ring" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M33 4 C 14 2, 3 17, 5 32 C 7 49, 23 57, 37 54 C 52 50, 58 36, 54 22 C 50 9, 38 3, 25 7" stroke="#3B3B34" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="nl">Judgment</span></a><a class="nd ahead" href="/thinking/creativity/" style="left: 69.50%"><span class="nb" style="top: 31px"><i class="dot d4"></i><svg class="ring" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M33 4 C 14 2, 3 17, 5 32 C 7 49, 23 57, 37 54 C 52 50, 58 36, 54 22 C 50 9, 38 3, 25 7" stroke="#3B3B34" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="nl">Creativity</span></a><a class="nd ahead" href="/thinking/lookout/" style="left: 82.50%"><span class="nb" style="top: 13px"><i class="dot d5"></i><svg class="ring" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M33 4 C 14 2, 3 17, 5 32 C 7 49, 23 57, 37 54 C 52 50, 58 36, 54 22 C 50 9, 38 3, 25 7" stroke="#3B3B34" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="nl">Lookout</span></a><a class="nd" href="/doors/" style="left: 95.50%"><span class="nb" style="top: 32px"><img src="/assets/img/door-small.png" alt="" style="width: 34px; height: 56px; display: block"></span><span class="nl">Doors</span></a>
 </div></nav>
 <main style="padding-top: 26px">
-<div data-if="s0">
 <div class="lead"><div class="txt nar"><p class="eb">Protecting human thinking</p>
-<h1 class="h">The concern that AI could weaken our thinking is real</h1>
-<p class="p">AI is a tool of incredible convenience. Ask it a question and you get an answer; describe a report, a lesson plan, or a letter, and a finished draft appears in seconds. We can get a great deal done this way, or at least appear to, without engaging nearly as deeply as we once had to.</p><p class="p">That engagement was doing something for us. Reading the whole article, struggling through a first draft, and getting it wrong a few times are how we come to understand things and get better at them. When we hand that work to AI, we get the result, and we may miss what the work would have built in us.</p><p class="p">Researchers are beginning to see signs of this, though it's early and there's a lot nobody knows yet. People have concerns about many parts of how we think. Here are four to start with.</p>
+<h1 class="h">Could AI make us all stupider? Definitely.</h1>
+<p class="p">AI is incredibly convenient. Ask a question, and you get an answer. Describe a report, a lesson plan, or a letter, and a finished draft appears in seconds. We can get a great deal done this way, or at least appear to, while using our brains a lot less than we used to.</p>
+<p class="p">Here’s the catch: when our brains don’t work hard, they get soft. Reading the whole article, struggling through a first draft, and getting it wrong a few times is how we come to understand things and get better at them. Hand that work to AI, and we get the result, but we risk not learning, not improving, and maybe even sliding backward.</p>
+<p class="p">Research is starting to point to effects on many parts of how our brains work, though we’re just at the beginning. We’ve chosen four for this journey. It takes about 15 minutes, and we hope that by the end you’ll feel better equipped to have an informed conversation about what AI might do to our brains.</p>
 </div>
-<img class="art big" src="/assets/img/helmet.png" alt="Watercolor climbing helmet with a mountain behind it"></div>
-<div class="four"><button class="fb" data-click="go1"><i class="dot d1"></i><b>Memory</b><span>The knowledge you carry with you and think with</span></button><button class="fb" data-click="go2"><i class="dot d2"></i><b>Persistence</b><span>Staying with a problem when the answer doesn't come</span></button><button class="fb" data-click="go3"><i class="dot d3"></i><b>Judgment</b><span>Knowing whether something is good, and whether you'd put your name on it</span></button><button class="fb" data-click="go4"><i class="dot d4"></i><b>Creativity</b><span>Coming up with ideas that are your own</span></button></div>
-<div class="try"><button class="tryh" data-click="t_guess" data-aria-expanded="o_guess"><span style="flex: 999 1 300px; min-width: 0; text-align: left"><span class="hand" style="display: block">Which of these would you least want to lose?</span><span class="know" style="display: block">A question to think about, or to ask someone you work with.</span></span><span class="pill"><span data-text="l_guess"></span></span></button>
-<div data-if="o_guess" hidden><div class="tryb"><p class="q">Imagine losing a little of your memory, persistence, judgment, or creativity over the next few years, slowly enough that you might not notice. Which would bother you most? What would you see, at work or at home, that told you it was happening?</p><p class="q">Try asking a colleague. You may not choose the same one, and the reasons are usually the interesting part.</p></div></div></div>
+<div class="hel"><img class="helimg" src="/assets/img/helmet.png" alt="Watercolor climbing helmet with a mountain behind it">
+<button class="flip" onClick="{{ flip }}" aria-label="{{ flipSay }}"><span class="{{ flipC }}" aria-hidden="true"><span class="face"><span>What’s with the helmet?</span><small>Flip me</small></span><span class="face back"><span>It’s to protect your brains, people!</span></span></span></button></div></div>
+<div class="res" style="max-width: none; margin-top: 10px"><p class="rl">You’ll leave with something</p><p class="rt" style="font-size: 16px">Along the way, you’ll make some choices and jot down some thoughts. At the end, you can download them all on one page, to keep for yourself or bring to a workshop. What you write stays on your own device.</p></div>
 
+<section class="ask">
+<h2 class="hand" style="font-size: 36px">Which of these are you most concerned about losing?</h2>
+<p class="q" style="margin: 4px 0 0">Pick one. You can change your mind.</p>
+<div class="four">
+<button class="{{ k1 }}" onClick="{{ pick1 }}" aria-pressed="{{ on1 }}"><span class="fbt"><i class="dot d1"></i><sc-if value="{{ on1 }}"><span class="yours">Your pick</span></sc-if></span><b>Memory</b><span>The knowledge you carry with you and think with</span></button>
+<button class="{{ k2 }}" onClick="{{ pick2 }}" aria-pressed="{{ on2 }}"><span class="fbt"><i class="dot d2"></i><sc-if value="{{ on2 }}"><span class="yours">Your pick</span></sc-if></span><b>Persistence</b><span>Staying with a problem when the answer doesn't come</span></button>
+<button class="{{ k3 }}" onClick="{{ pick3 }}" aria-pressed="{{ on3 }}"><span class="fbt"><i class="dot d3"></i><sc-if value="{{ on3 }}"><span class="yours">Your pick</span></sc-if></span><b>Judgment</b><span>Knowing whether something is good, and whether you'd put your name on it</span></button>
+<button class="{{ k4 }}" onClick="{{ pick4 }}" aria-pressed="{{ on4 }}"><span class="fbt"><i class="dot d4"></i><sc-if value="{{ on4 }}"><span class="yours">Your pick</span></sc-if></span><b>Creativity</b><span>Coming up with ideas that are your own</span></button>
 </div>
-<div data-if="s1" hidden>
-<div class="lead"><div class="txt"><p class="eb">Memory</p>
-<h1 class="h">The knowledge you carry with you</h1>
-<p class="p">When we can look up anything, it's tempting to figure we don't need to remember much. But what we know is also what we think with. A birder on a walk notices the one call that doesn't belong because she knows the others; someone who hasn't learned them just hears birds.</p><p class="p">Getting knowledge to stay takes some work. We have to use it, explain it to somebody, forget part of it, and pull it back again. A clear summary from AI skips all of that, and because it makes sense as we read it, it can feel as though we've learned it.</p><p class="p">A week later, we may find that it didn't stay. That matters even more when we work with AI, because what we already know is what lets us question what it tells us. The less we carry in our own heads, the more we have to take its word for it.</p>
-<div class="res"><p class="rl">From the research</p><p class="rt">High school students who practiced math with a chatbot did much better on the practice problems. On the exam, without it, they did worse than students who had never used it. Students whose AI gave them hints and held back the answers did about as well as everyone else. <a href="https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education">Read about the study</a></p></div></div>
-<img class="art" src="/assets/img/art-memory.webp" alt="Watercolor hiking backpack with hills behind it"></div>
-
-<div class="try"><button class="tryh" data-click="t_mnem" data-aria-expanded="o_mnem"><span style="flex: 999 1 300px; min-width: 0; text-align: left"><span class="hand" style="display: block">Make up a sentence to remember all four</span><span class="know" style="display: block">Inventing it yourself is a good part of what makes it stay.</span></span><span class="pill"><span data-text="l_mnem"></span></span></button>
-<div data-if="o_mnem" hidden><div class="tryb"><p class="q">Memory, persistence, judgment, and creativity: M, P, J, C. Make up a sentence whose words start with those letters, and say it out loud a couple of times. A ridiculous picture is easier to remember than a sensible one.</p><div class="row"><button class="act" data-click="showBest">Just give me a good one</button><button class="act" data-click="showMore">Show me five more</button></div><div data-if="best" hidden><p class="big">Moose Prefer Juicy Clover.</p></div><div data-if="more" hidden><ul class="ul"><li>Muddy Pigs Jump Creeks.</li><li>My Parrot Juggles Carrots.</li><li>Mice Pack Jam Cookies.</li><li>Most Penguins Judge Cooking.</li><li>Many People Juggle Commitments.</li></ul></div></div></div></div>
-<div class="try"><button class="tryh" data-click="t_palace" data-aria-expanded="o_palace"><span style="flex: 999 1 300px; min-width: 0; text-align: left"><span class="hand" style="display: block">Build a memory palace</span><span class="know" style="display: block">People have used this for more than two thousand years to remember speeches and long lists.</span></span><span class="pill"><span data-text="l_palace"></span></span></button>
-<div data-if="o_palace" hidden><div class="tryb"><ol class="ul"><li>Picture a place you know by heart, like your kitchen.</li><li>Choose four spots in it, in the order you would walk past them.</li><li>Put one strange picture in each spot. An elephant in the sink for memory. A mule on the stove that will not budge, for persistence. A judge in the refrigerator, robe and all, for judgment. Wet paint across the whole table for creativity.</li><li>Close your eyes and walk through. What do you see at each spot?</li></ol><p class="know">Walk through again tomorrow and see what is still there. Then try the same kitchen with something you need to remember, like the points you want to make in a meeting. <a href="https://en.wikipedia.org/wiki/Method_of_loci">More about memory palaces</a></p></div></div></div>
-
+<sc-if value="{{ picked }}">
+<div class="why"><label class="lab" for="why" style="display: block; font-size: 18px; margin: 0">{{ pickName }}. Why that one?</label>
+<p class="q" style="margin: 2px 0 10px">{{ prompt }}</p>
+<textarea class="in" id="why" rows="3" style="width: 100%; display: block" value="{{ whyText }}" onChange="{{ typeWhy }}" placeholder="A few words is plenty."></textarea>
+<sc-if value="{{ askStakes }}"><div class="row"><button class="act" onClick="{{ showStakes }}">Show me what’s at stake</button></div></sc-if>
 </div>
-<div data-if="s2" hidden>
-<div class="lead"><div class="txt"><p class="eb">Persistence</p>
-<h1 class="h">Staying with it when the answer doesn't come</h1>
-<p class="p">Anyone who has learned an instrument or fixed an old engine knows the stretch where nothing is working. If you stay with it, a lot of the learning happens right there. You also find out that you can stay, which makes the next hard thing easier to start.</p><p class="p">AI offers a way out of that stretch at any moment. Sometimes that's just what we need, because not every struggle is worth having. But if we take the way out every time, being stuck can start to feel like a sign to stop.</p><p class="p">The more we use AI, the more it makes sense to keep some hard things in our lives on purpose. A crossword, a recipe from scratch, or the first draft of a letter that matters would all do. Choose something you like enough to come back to.</p>
-<div class="res"><p class="rl">From the research</p><p class="rt">In three experiments, people had help from AI on math or reading for a few minutes, and then it was taken away. They solved fewer problems than people who had never had it, and in two of the three they were more likely to give up. In one of them, people who had asked for hints held up about as well as people without AI. Nobody knows yet how long the effect lasts. <a href="https://arxiv.org/abs/2604.04721">Read the study</a></p></div></div>
-<img class="art" src="/assets/img/art-persistence.webp" alt="Watercolor vines climbing a tall trellis"></div>
-
-<div class="try"><button class="tryh" data-click="t_puzzle" data-aria-expanded="o_puzzle"><span style="flex: 999 1 300px; min-width: 0; text-align: left"><span class="hand" style="display: block">Practice persistence with a word puzzle</span><span class="know" style="display: block">AI could solve this in a second, so the only reason to do it is what it does for you.</span></span><span class="pill"><span data-text="l_puzzle"></span></span></button>
-<div data-if="o_puzzle" hidden><div class="tryb"><p class="q"><b>How many words of four letters or more can you make from these letters?</b> The first few come quickly, and then they stop. Notice when you first want to quit, and see if you can find two more after that.</p><div aria-label="Letters: W A T E R S H E D" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px"><span class="tile">W</span><span class="tile">A</span><span class="tile">T</span><span class="tile">E</span><span class="tile">R</span><span class="tile">S</span><span class="tile">H</span><span class="tile">E</span><span class="tile">D</span></div><textarea class="in" aria-label="Your words" rows="2" style="width: 100%" data-input="typeWords" placeholder="Separate words with spaces"></textarea><div class="row"><button class="act" data-click="countWords">Count my words</button></div><div data-if="counted" hidden><p class="q" style="margin-top: 14px"><b><span data-text="countMsg"></span></b> <span data-text="countNote"></span></p></div><p class="know" style="margin-top: 14px">If word puzzles are not your thing, what is? The hard thing you already do because you enjoy it is doing the same job.</p></div></div></div>
-
+</sc-if>
+<sc-if value="{{ stakes }}">
+<p class="setup">Say AI wrote your last report. It took four minutes, and it looked great.</p>
+<div class="stakes">
+<sc-if value="{{ v1 }}"><div class="{{ w1 }}"><p class="sl"><i class="dot d1"></i><b>Memory</b></p><p class="q">That afternoon, you’re in the meeting about it. Someone asks what you meant by the second recommendation, and you’re not really sure. You read it, more or less. But you didn’t have to come up with it, so it didn’t really stick.</p></div></sc-if>
+<sc-if value="{{ v2 }}"><div class="{{ w2 }}"><p class="sl"><i class="dot d2"></i><b>Persistence</b></p><p class="q">Getting started used to take a while. You’d sit with a blank page, try out some ideas, and work out how they fit together. AI skips you right past that part. So the next time you start one on your own, five minutes with a blank page might feel pretty long.</p></div></sc-if>
+<sc-if value="{{ v3 }}"><div class="{{ w3 }}"><p class="sl"><i class="dot d3"></i><b>Judgment</b></p><p class="q">You looked it over, it seemed pretty good, and you sent it. Later, a colleague mentions that it makes the same point in three different places. You look again, and now you see it too. That’s easy to miss when a draft shows up looking finished.</p></div></sc-if>
+<sc-if value="{{ v4 }}"><div class="{{ w4 }}"><p class="sl"><i class="dot d4"></i><b>Creativity</b></p><p class="q">It’s clear, it’s polished, and it sounds a lot like every other report AI writes. The phrases you like to use, and the particular way you have of explaining things, didn’t quite make it in.</p></div></sc-if>
 </div>
-<div data-if="s3" hidden>
-<div class="lead"><div class="txt"><p class="eb">Judgment</p>
-<h1 class="h">Knowing whether it's good</h1>
-<p class="p">AI's work arrives looking finished. The sentences are smooth, the headings are in order, and nothing is obviously wrong. Whether it's any good is a separate question: does it make sense, does it say what matters, and would you put your name on it?</p><p class="p">We learn to answer that by doing the work ourselves and caring how it turns out. An experienced teacher can look at a lesson plan and see that the kids will be lost by the second activity. She knows because she has taught a few that went that way.</p><p class="p">If we mostly approve what we're given, it's harder to see where that kind of knowing would come from. We need it more as AI does more of the writing, and we may be getting less practice at it. Reading closely, and asking why something works or doesn't, is one way to keep it.</p>
-<div class="res"><p class="rl">From the research</p><p class="rt">After doctors in Poland began using AI to help find growths during colonoscopies, they found fewer of them when they worked without it. In a separate survey, people who had more confidence in AI said they did less critical thinking when they used it at work. <a href="https://www.apa.org/monitor/2026/07-08/ai-job-skills-thinking">Read about both</a></p></div></div>
-<img class="art" src="/assets/img/art-judgment.webp" alt="Watercolor pocket compass"></div>
-
-<div class="try"><button class="tryh" data-click="t_taste" data-aria-expanded="o_taste"><span style="flex: 999 1 300px; min-width: 0; text-align: left"><span class="hand" style="display: block">Choose the best of three</span><span class="know" style="display: block">All three say the same thing, so the choice comes down to how they say it.</span></span><span class="pill"><span data-text="l_taste"></span></span></button>
-<div data-if="o_taste" hidden><div class="tryb"><p class="q">AI wrote these three invitations to a family creek walk. The details are the same in each. Which one would you send?</p><div class="cards"><div class="tool"><p class="ts" style="font-size: 16px">Join us on Saturday from 1 to 3 for a family walk along the creek. Together we'll turn over rocks and search for the crayfish that live underneath them. Everyone should expect to get wet, so please remember to bring boots and a towel.</p><button class="act" style="margin-top: auto; align-self: flex-start" data-click="aA"><span data-text="aA_l"></span></button></div><div class="tool"><p class="ts" style="font-size: 16px">Families, come walk the creek with us on Saturday, 1 to 3. We'll turn over rocks and look for crayfish. You'll get wet. Bring boots and a towel.</p><button class="act" style="margin-top: auto; align-self: flex-start" data-click="aB"><span data-text="aB_l"></span></button></div><div class="tool"><p class="ts" style="font-size: 16px">What lives under a rock in a creek? Bring your family on Saturday from 1 to 3 and find out. We'll walk the creek, turn over rocks, and look for crayfish, and we'll all get wet, so pack boots and a towel.</p><button class="act" style="margin-top: auto; align-self: flex-start" data-click="aC"><span data-text="aC_l"></span></button></div></div><div data-if="aPicked" hidden><p class="q" style="margin-top: 18px"><b>What made you choose it?</b> The facts were the same, so it was something in the writing: the length, the first line, or whether it sounded like a person. Your sense of that came from all the invitations you have read, written, and ignored over the years.</p><p class="q">Now imagine ten pages of a report in the same smooth voice. How far in would you still be reading this closely?</p></div></div></div></div>
-<div class="try"><button class="tryh" data-click="t_know" data-aria-expanded="o_know"><span style="flex: 999 1 300px; min-width: 0; text-align: left"><span class="hand" style="display: block">Judge something you may know less about</span><span class="know" style="display: block">What you know about a subject changes how well you can judge what AI says about it.</span></span><span class="pill"><span data-text="l_know"></span></span></button>
-<div data-if="o_know" hidden><div class="tryb"><p class="q">AI wrote these three explanations of how an airplane wing holds a plane up. Which one would you put in front of a class?</p><div class="cards"><div class="tool"><p class="ts" style="font-size: 16px">A wing is shaped and tilted so that it turns the oncoming air downward. As the wing pushes the air down, the air pushes the wing up.</p><button class="act" style="margin-top: auto; align-self: flex-start" data-click="bA"><span data-text="bA_l"></span></button></div><div class="tool"><p class="ts" style="font-size: 16px">The top of a wing is curved, so air going over it has farther to travel. It has to speed up to meet the air passing underneath, and that faster air has lower pressure, which lifts the wing.</p><button class="act" style="margin-top: auto; align-self: flex-start" data-click="bB"><span data-text="bB_l"></span></button></div><div class="tool"><p class="ts" style="font-size: 16px">Air speeds up as it flows over the top of a wing, and its pressure drops. The higher pressure underneath the wing pushes it up.</p><button class="act" style="margin-top: auto; align-self: flex-start" data-click="bC"><span data-text="bC_l"></span></button></div></div><div data-if="bPicked" hidden><p class="q" style="margin-top: 18px"><b>The second one contains a well-known mistake.</b> The air going over the top doesn't have to meet the air underneath, and it doesn't. Textbooks repeated that explanation for years, and it sounds every bit as good as the other two. <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/equal-transit-theory-interactive/">See NASA's explanation</a></p><p class="q">Most of us who don't know much about flight would go by how it sounds. Where in your own work do you know enough to judge what AI gives you, and where would you want to ask someone who does?</p></div></div></div></div>
-
-</div>
-<div data-if="s4" hidden>
-<div class="lead"><div class="txt"><p class="eb">Creativity</p>
-<h1 class="h">Coming up with ideas that are yours</h1>
-<p class="p">First ideas tend to be the ones everybody has. The odd, particular ones usually come later, after the obvious ones are used up. They come out of your own experience, the places you know, and the people you've worked with.</p><p class="p">AI can give you ten decent ideas before you've had one. That can be a real help when you're stuck. It's also hard to think past a list once you've read it, and your own ideas may never get their turn.</p><p class="p">AI gives other people much the same ten. Each of us might feel more creative while our work, taken together, grows more alike. Something would be lost if every summer camp, grant proposal, and birthday toast started to sound the same.</p>
-<div class="res"><p class="rl">From the research</p><p class="rt">Some writers were given story ideas by AI, and readers rated their stories as more creative, especially when the writer was less creative to begin with. Those stories were also more like one another than the ones people wrote without AI. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532">Read the study</a></p></div></div>
-<img class="art" src="/assets/img/art-creativity.webp" alt="Watercolor light bulb with a seedling growing inside"></div>
-
-<div class="try"><button class="tryh" data-click="t_ideas" data-aria-expanded="o_ideas"><span style="flex: 999 1 300px; min-width: 0; text-align: left"><span class="hand" style="display: block">Come up with five ideas, then see ten from AI</span><span class="know" style="display: block">Try it in this order and notice what the list does to your own thinking.</span></span><span class="pill"><span data-text="l_ideas"></span></span></button>
-<div data-if="o_ideas" hidden><div class="tryb"><p class="q">You have a group outside for the first ten minutes of the day. They could be kids or adults, in a field or a parking lot. <b>What are five fun ways to begin?</b> Get to five before you look, even if the last two are strange.</p><div class="two"><div><p class="lab">Your five</p><textarea class="in" aria-label="Your five ideas" rows="7" style="width: 100%" placeholder="Type them here, or use paper"></textarea><p class="know" style="margin-top: 8px">Your list stays here so you can compare. It isn't saved or sent anywhere.</p></div><div data-if="ideas" hidden><div><p class="lab">Ten from AI</p><ol class="ul"><li>Everyone finds something smaller than a fingernail and introduces it to the group.</li><li>Stand still with eyes closed and raise a finger for each new sound.</li><li>Match paint chips to colors you can find on the ground.</li><li>Draw a map of the place from memory, then walk it and fix the map.</li><li>In pairs, one person leads the other, eyes closed, to a tree. Can they find it again with their eyes open?</li><li>Vote with your feet: walk to the spot where you would build a nest.</li><li>Find evidence that someone was here before you, animal or human.</li><li>Lie down and describe the sky to someone who has never seen one.</li><li>Trace your shadow in chalk, and come back to it at the end of the day.</li><li>Each person asks one question about this place that nobody here can answer.</li></ol></div></div></div><div data-if="noIdeas"><div class="row"><button class="act" data-click="showIdeas">Show me ten ideas from AI</button></div></div><div data-if="ideas" hidden><p class="q" style="margin-top: 18px"><b>What happened to your own thinking when you read those?</b></p><ul class="ul"><li>Did they give you new ideas, or did you stop having your own?</li><li>Did you start changing them and adding to them, or just choosing?</li><li>Is there one on your list that AI would never have come up with?</li><li>What if you had asked AI first? Would you have thought of your five?</li></ul></div></div></div></div>
-
-</div>
-<div data-if="s5" hidden>
-<div class="lead"><div class="txt"><p class="eb">Lookout</p>
-<h1 class="h">What do you remember?</h1>
-<p class="p">Look away from the screen for a moment and see if you can name all four. If one is missing, give it a little time before you check. Working to bring it back will help it stay.</p><p class="p">These four are only a start. People are also concerned about attention, and about how we think together with other people. We'll add more here as we learn more.</p><p class="p">None of this means you have to stop using AI, or start. In two of the studies here, people who got hints from AI, and still had to work out the answers, did about as well as people who never used it. Where to use it, and where to leave it out, is something each of us can decide on purpose.</p>
-</div>
-<img class="art" src="/assets/img/art-lookout.webp" alt="Small green figure standing on a big rock, looking out"></div>
-
-<div class="try"><button class="tryh" data-click="t_dig" data-aria-expanded="o_dig"><span style="flex: 999 1 300px; min-width: 0; text-align: left"><span class="hand" style="display: block">Explore the research with an AI</span><span class="know" style="display: block">This prompt asks an AI to think with you and leave the conclusions to you.</span></span><span class="pill"><span data-text="l_dig"></span></span></button>
-<div data-if="o_dig" hidden><div class="tryb"><p class="q">Copy this into any AI you use. It works best with one that can search the web.</p><div class="prompt"><span data-text="prompt"></span></div><div class="row"><button class="act" data-click="copyPrompt">Copy the prompt</button><div data-if="copyMsg" hidden><span class="know"><span data-text="copyMsg"></span></span></div></div></div></div></div>
-<div class="try"><button class="tryh" data-click="t_read" data-aria-expanded="o_read"><span style="flex: 999 1 300px; min-width: 0; text-align: left"><span class="hand" style="display: block">Read one of the writers we learned from</span><span class="know" style="display: block">Both have been thinking about these questions for a long time.</span></span><span class="pill"><span data-text="l_read"></span></span></button>
-<div data-if="o_read" hidden><div class="tryb"><p style="margin: 0; font-size: 16px; font-weight: 700; line-height: 1.5"><a href="https://calnewport.com/the-good-thing-about-hard-things/">Cal Newport, "The Good Thing About Hard Things"</a></p><p class="know" style="margin-bottom: 14px">On why it matters to keep doing difficult mental work.</p><p style="margin: 0; font-size: 16px; font-weight: 700; line-height: 1.5"><a href="https://www.newcartographies.com/p/a-brief-history-of-educational-machinery">Nicholas Carr, "A Brief History of Educational Machinery"</a></p><p class="know">On the technologies that were each supposed to replace the classroom.</p></div></div></div>
-
-</div>
-
+<div class="row"><sc-if value="{{ askOthers }}"><button class="act" onClick="{{ showOthers }}">See the other three</button></sc-if><span class="know">Hold on to your pick. We’ll come back to it at the end.</span></div>
+</sc-if>
+</section>
 </main>
 <svg class="hills" aria-hidden="true" viewBox="0 0 1200 70" preserveAspectRatio="none" fill="none"><path d="M0 52 C 90 44, 150 60, 250 50 C 330 42, 360 24, 400 14 C 410 18, 418 26, 428 28 C 446 16, 462 6, 474 4 C 492 16, 506 34, 530 42 C 600 60, 690 40, 770 48 C 800 51, 806 34, 822 35 C 838 38, 828 56, 814 51 C 804 45, 880 38, 960 47 C 1040 56, 1110 42, 1200 50" stroke="#3B3B34" stroke-width="1.5" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
 <nav aria-label="Back and forward" class="foot">
-<div><div data-if="hasPrev" hidden><button class="fbn" data-click="prev"><span class="go bk"><img class="sg" src="/assets/img/signpost.png" alt=""><b><span data-text="prevLabel"></span></b></span></button></div><div data-if="isFirst"><a class="fbn" href="/"><span class="go bk"><img class="sg" src="/assets/img/door.png" alt=""><b>Doors</b></span></a></div></div>
-<div><div data-if="hasNext"><button class="fbn" data-click="next"><span class="go"><b><span data-text="nextLabel"></span></b><img class="sg" src="/assets/img/signpost.png" alt=""></span></button></div><div data-if="isLast" hidden><a class="fbn" href="/"><span class="go"><b>Doors</b><img class="sg" src="/assets/img/door.png" alt=""></span></a></div></div>
+<div><a class="fbn" href="/doors/"><span class="go bk"><img class="sg" src="/assets/img/door.png" alt=""><b>Doors</b></span></a></div>
+<div><a class="fbn" href="/thinking/memory/"><span class="go"><b>Memory</b><img class="sg" src="/assets/img/signpost.png" alt=""></span></a></div>
 </nav>
 </div>
 </div>
-<script src="/assets/thinking.js"></script>
+</div>
+<script src="/assets/journey.js"></script>
+<script>
+class Component extends DCLogic {
+renderVals() {
+var self = this, s = this.state || {}, p = s.pick || 0;
+var names = ['', 'Memory', 'Persistence', 'Judgment', 'Creativity'];
+var prompts = ['', 'What do you always want to have in your own head?', 'What\'s something hard you\'re glad you stuck with?', 'When did you know something wasn\'t right, even though it looked fine?', 'What do you make or think up that feels like you?'];
+var whys = s.whys || {};
+function set(o) { return function () { self.setState(o); }; }
+function keep(o) {
+self.setState(o);
+try {
+var all = JSON.parse(localStorage.getItem('greentime-thinking') || '{}');
+localStorage.setItem('greentime-thinking', JSON.stringify(Object.assign(all, o)));
+} catch (e) {}
+}
+var out = {
+picked: p > 0, pickName: names[p], stakes: p > 0 && !!s.open,
+askStakes: !s.open, askOthers: !s.others,
+flip: function () { self.setState({ over: !(self.state || {}).over }); }, flipC: s.over ? 'fin over' : 'fin',
+flipSay: s.over ? 'It\'s to protect your brains, people!' : 'What\'s with the helmet? Flip the card',
+showStakes: set({ open: true }), showOthers: set({ others: true }),
+prompt: prompts[p], whyText: whys[p] || '',
+typeWhy: function (e) { var o = {}; o[p] = e.target.value; keep({ whys: Object.assign({}, whys, o) }); }
+};
+[1, 2, 3, 4].forEach(function (n) {
+out['on' + n] = p === n;
+out['k' + n] = p === n ? 'fb on' : 'fb';
+out['pick' + n] = function () { keep({ pick: n }); };
+out['v' + n] = p === n || !!s.others;
+out['w' + n] = p === n ? 'st mine' : 'st';
+});
+return out;
+}
+}
+startPage(Component, document.getElementById("page"));
+</script>
 </body>
 </html>
