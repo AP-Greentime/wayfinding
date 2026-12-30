@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lookout | Protecting human thinking</title>
+<meta name="description" content="Look back. What do you see?">
+<link rel="icon" href="/assets/img/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&amp;family=Caveat:wght@700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F9F2DC}
+a{color:#2A7B4E}a:hover{color:#465E30}
+.eb{margin:0 0 6px;font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#465E30}
+.h{margin:0 0 14px;font-size:38px;line-height:1.15;color:#2A7B4E}
+.p{margin:0 0 14px;font-size:18px;line-height:1.65;max-width:760px}
+.q{margin:0 0 14px;font-size:16px;line-height:1.6;max-width:760px}
+.know{margin:0;font-size:15px;line-height:1.55;color:#5E5E52;max-width:760px}
+.try{margin-top:22px;border:1.6px solid #55554A;border-radius:120px 14px 110px 16px/14px 80px 16px 90px;background:#FFFDF6}
+.tryh{width:100%;display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:18px 24px;border:none;background:transparent;font:inherit;color:inherit;cursor:pointer}
+.tryb{padding:4px 24px 26px}
+.hand{margin:0;font-family:'Caveat',cursive;font-size:29px;line-height:1.2;color:#465E30}
+.pill{min-height:44px;display:flex;align-items:center;padding:0 22px;border-radius:999px;background:#E6CA4B;color:#333;font-size:15px;font-weight:700}
+.act{min-height:46px;padding:0 20px;border:2px solid #2A7B4E;border-radius:999px;background:#FFFDF6;color:#2A7B4E;font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px}
+.in{font:inherit;font-size:16px;padding:12px;border:1px solid #D6DDC6;border-radius:10px;background:#fff;box-sizing:border-box}
+.lead{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:flex-start}.txt{flex:999 1 520px;min-width:0;max-width:760px}
+.art{flex:1 1 240px;min-width:0;max-width:300px;height:auto;margin:44px auto 0}.art.big{max-width:500px;flex-basis:440px;margin-top:10px}.txt.nar{flex-basis:480px;max-width:600px}
+.lab{margin:0 0 8px;font-size:15px;font-weight:700;color:#465E30}.two{display:flex;flex-wrap:wrap;gap:20px 32px}.two>div{flex:1 1 320px;min-width:0}.two .ul{margin:0}
+.dot{display:block;background-size:contain;background-repeat:no-repeat;background-position:center}
+.d0{background-image:url(/assets/img/dot-d0.webp)}.d1{background-image:url(/assets/img/dot-d1.webp)}.d2{background-image:url(/assets/img/dot-d2.webp)}.d3{background-image:url(/assets/img/dot-d3.webp)}.d4{background-image:url(/assets/img/dot-d4.webp)}.d5{background-image:url(/assets/img/dot-d5.webp)}
+.map{position:sticky;top:0;z-index:5;background:#F9F2DC;padding:8px 0 6px}
+.mapin{position:relative;height:88px}
+.trail{position:absolute;left:0;top:0;width:100%;height:60px}
+.nd{position:absolute;top:0;width:96px;height:88px;margin-left:-48px;padding:0;border:none;background:transparent;font:inherit;cursor:pointer;text-decoration:none;display:block}
+.nb{position:absolute;left:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center}
+.nb .dot{width:28px;height:28px}.nd.ahead .dot{opacity:.42}.nd.here .dot{width:36px;height:36px}
+.ring{display:none;position:absolute;width:54px;height:54px}.nd.here .ring{display:block}
+.nl{position:absolute;left:0;right:0;bottom:0;text-align:center;font-size:14px;line-height:20px;font-weight:600;color:#5E5E52}.nd.here .nl{color:#2A7B4E;font-weight:700}.nd:hover .nl{color:#2A7B4E}
+.sp{position:absolute;opacity:.8}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+.foot>div:last-child{margin-left:auto}.fbn{display:inline-block;padding:8px 0;border:none;background:transparent;font:inherit;cursor:pointer;text-decoration:none}
+.go{display:flex;align-items:center;gap:10px;font-size:20px;color:#2A7B4E}.sg{display:block;height:132px;width:auto}.bk .sg{transform:scaleX(-1)}
+.hills{display:block;width:100%;height:60px;margin:36px 0 14px}
+button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #2A7B4E;outline-offset:3px;border-radius:8px}
+@media(max-width:760px){.nd{width:44px;margin-left:-22px}.nl{display:none}.nd.here .nl{display:block;left:-40px;right:-40px}.nb .dot{width:22px;height:22px}.nd.here .dot{width:30px;height:30px}.ring{width:44px;height:44px}.sp{display:none}.h{font-size:31px}.p{font-size:17px}.go{font-size:17px;gap:4px}.sg{height:96px}.art,.art.big{margin-top:0;max-width:260px}.wrapin{padding-left:20px!important;padding-right:20px!important}.tryh{padding:16px 18px}.tryb{padding:4px 18px 22px}}
+.cards{display:flex;flex-wrap:wrap;gap:16px}
+.tool{flex:1 1 260px;min-width:0;box-sizing:border-box;background:#FFFDF6;border:1px solid #E6DDC0;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:14px}
+.ts{margin:0;font-size:15px;line-height:1.6}
+.ul{margin:12px 0;padding-left:22px;font-size:16px;line-height:1.75;max-width:760px}
+.big{margin:16px 0 0;font-family:'Caveat',cursive;font-size:36px;color:#2A7B4E}
+.tile{width:48px;height:48px;border-radius:10px;background:#E3EAD5;display:flex;align-items:center;justify-content:center;font-size:23px;font-weight:700;color:#2A5B3C}
+.res{margin:6px 0 4px;background:#EEF2E3;border-radius:14px;padding:18px 22px;max-width:760px;box-sizing:border-box}
+.rl{margin:0 0 4px;font-size:14px;font-weight:700;color:#465E30}.rt{margin:0;font-size:15px;line-height:1.6;color:#4A4A40}
+.four{display:flex;flex-wrap:wrap;gap:14px;margin:20px 0 4px}
+.fb{box-sizing:border-box;text-decoration:none;flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:6px;text-align:left;padding:18px;background:#FFFDF6;border:1px solid #E6DDC0;border-radius:14px;font:inherit;font-size:15px;line-height:1.5;color:#333;cursor:pointer}.fb .dot{width:30px;height:30px}.fb b{font-size:18px;color:#2A7B4E}
+.prompt{white-space:pre-line;background:#fff;border:1px solid #D6DDC6;border-radius:10px;padding:18px;font-size:15px;line-height:1.6;max-width:760px;box-sizing:border-box}
+summary::-webkit-details-marker{display:none}
+.sitemenu a{display:block;padding:11px 20px;color:#333333;text-decoration:none;font-size:17px}
+.sitemenu a:hover,.sitemenu a:focus-visible{background:#F9F2DC;color:#2A7B4E}
+.guess{margin:4px 0 0;padding:20px 24px 22px;max-width:760px;box-sizing:border-box;background:#FFFDF6;border:1.6px solid #55554A;border-radius:120px 14px 110px 16px/14px 80px 16px 90px}
+.act.on{background:#2A7B4E;color:#fff}.found{margin-top:18px;padding-top:16px;border-top:1px solid #E6DDC0}
+.pair{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:flex-start;margin-top:26px}.ask .pair{margin-top:6px}.pa{flex:1.3 1 480px;min-width:0}.pb{flex:1 1 340px;min-width:0}
+@media(max-width:760px){.pa,.pb{flex-basis:100%}}
+.card{box-sizing:border-box;padding:18px 24px 24px;background:#FFFDF6;border:1px solid #E6DDC0;border-radius:14px}.ins{display:flex;flex-direction:column;gap:16px}
+.ask{margin-top:30px}.ask .lab{display:block}.in[type=text]{min-height:48px}
+.spots{display:flex;flex-wrap:wrap;gap:14px;margin:22px 0 18px}
+.spot{flex:1 1 130px;min-width:0;box-sizing:border-box;min-height:150px;display:flex;flex-direction:column;gap:3px;padding:16px 18px;border:2px dashed #C9C3A4;border-radius:14px}
+.spot .dot{width:28px;height:28px;margin-bottom:4px;opacity:.45}.spot b{font-size:18px;color:#5E5E52}.sn{font-size:14px;font-weight:600;color:#5E5E52}.ss{font-size:15px;line-height:1.45;color:#5E5E52;overflow-wrap:anywhere}
+.spot.lit{border:2px solid #2A7B4E;background:#fff}.spot.lit .dot{opacity:1}.spot.lit b{color:#2A7B4E}.spot.lit .ss{font-family:'Caveat',cursive;font-weight:700;font-size:23px;line-height:1.15;color:#333}
+.lk{min-height:44px;padding:0;border:none;background:transparent;font:inherit;font-size:16px;font-weight:600;color:#2A7B4E;text-decoration:underline;cursor:pointer;text-align:left}
+.paper{padding:22px 26px;background:#fff;border:1px solid #D6DDC6;border-radius:14px;font-size:18px;line-height:1.9}
+.sen{padding:3px 2px;border-radius:6px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.sen:hover{background:#F4F1E6}.sen.on{background:#F3DE8A}.sen.hit{background:#F3DE8A;text-decoration:line-through;text-decoration-thickness:1.5px}.sen.miss{background:#FBF4DA;border-bottom:2.5px dashed #C9A52B}.sen.either{background:#EEF2E3;border-bottom:2.5px dotted #2A7B4E}.sen.fine{border-bottom:2.5px solid #2A7B4E}.sen:focus-visible{outline:3px solid #2A7B4E}
+.slide{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}.slide input{flex:1 1 260px;max-width:480px;height:44px;accent-color:#2A7B4E;cursor:pointer}.num{font-size:34px;line-height:1;color:#2A7B4E;min-width:44px;text-align:right}
+.keepit{margin-top:22px;padding:18px 24px;background:#EEF2E3;border-radius:14px}
+.ul li{margin-bottom:8px}
+.idea{display:block;width:100%;box-sizing:border-box;min-height:52px;padding:12px 18px;margin:0 0 10px;text-align:left;border:2px solid #C9D3B4;border-radius:14px;background:#fff;font:inherit;font-size:17px;line-height:1.45;color:#333;cursor:pointer;overflow-wrap:anywhere}.idea:hover{border-color:#2A7B4E}.idea.on{border-color:#2A7B4E;background:#EEF2E3;font-weight:700}
+.nin{display:flex;align-items:center;gap:12px;margin-bottom:10px}.nin b{font-family:'Caveat',cursive;font-size:30px;line-height:1;color:#2A7B4E;width:20px}.nin input{flex:1;min-width:0}
+.note{margin:0 0 14px}.note:last-child{margin:0}.nq{margin:0;font-size:14px;line-height:1.5;color:#5E5E52}.na{margin:2px 0 0;font-family:'Caveat',cursive;font-weight:700;font-size:25px;line-height:1.2;color:#333;overflow-wrap:anywhere}
+.trip{flex:1 1 300px;min-width:0;box-sizing:border-box;padding:18px 22px 20px;background:#FFFDF6;border:1px solid #E6DDC0;border-radius:14px}.trip h3{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:18px;color:#2A7B4E}.trip h3 .dot{width:26px;height:26px}
+.spot input{width:100%;margin-top:4px}
+</style>
+</head>
+<body>
+<noscript><p style="margin: 0; padding: 14px 20px; background: #E6CA4B; font-family: sans-serif">This page needs JavaScript turned on to work.</p></noscript>
+<div id="page">
+<div style="background: #F9F2DC; font-family: 'Open Sans', sans-serif; color: #333333; min-height: 900px">
+<div class="wrapin" style="max-width: 1200px; margin: 0 auto; padding: 18px 40px 48px; box-sizing: border-box">
+<header style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 6px 0 16px">
+<a href="https://www.greentime.ai" aria-label="Greentime.ai home" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #2A7B4E">
+<img src="/assets/img/mark.png" alt="" style="height: 54px; width: auto; display: block">
+<span style="font-family: 'Open Sans', sans-serif; font-size: 34px; line-height: 1; font-weight: 400">Greentime.ai</span>
+</a>
+<details style="position: relative">
+<summary aria-label="Menu" style="list-style: none; cursor: pointer; width: 56px; height: 56px; border-radius: 50%; background: #326A55; display: flex; align-items: center; justify-content: center">
+<svg width="26" height="20" viewBox="0 0 26 20" fill="none" stroke="#F9F2DC" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M1.5 2h23M1.5 10h23M1.5 18h23"></path></svg>
+</summary>
+<nav class="sitemenu" aria-label="Greentime site" style="position: absolute; right: 0; top: 66px; z-index: 10; width: 270px; background: #FFFFFF; border: 1px solid #E6DDC0; border-radius: 16px; padding: 10px 0; overflow: hidden; box-shadow: 0 8px 24px rgba(51,51,51,0.14)">
+<a href="https://www.greentime.ai">Home</a>
+<a href="https://www.greentime.ai/calculator">AI's Environmental Impact</a>
+<a href="/new/" style="font-weight: 700; color: #2A7B4E">AI Wayfinding</a>
+<a href="https://www.greentime.ai/copy-of-services">Work With Us</a>
+<a href="https://www.greentime.ai/our-team">About</a>
+<a href="https://www.greentime.ai/contact-8">Contact</a>
+</nav>
+</details>
+</header>
+<nav aria-label="Map" class="map"><div class="mapin">
+<svg class="trail" aria-hidden="true" viewBox="0 0 1000 60" preserveAspectRatio="none" fill="none"><path d="M0 41 C 15 36, 30 38, 45 36 C 90 29, 130 41, 175 31 C 215 23, 250 47, 305 37 C 340 31, 352 20, 368 22 C 385 25, 377 43, 363 39 C 350 34, 376 23, 435 29 C 480 34, 520 43, 565 36 C 610 29, 650 23, 695 31 C 716 35, 730 38, 744 34 C 750 39, 755 45, 762 47 C 768 42, 774 37, 780 35 C 784 37, 787 40, 791 41 C 802 33, 814 23, 825 20 C 837 27, 846 42, 860 49 C 890 53, 925 36, 955 36 C 975 40, 988 33, 1000 38" stroke="#3B3B34" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>
+<i class="dot d2 sp" style="left: 10.6%; top: 16px; width: 9px; height: 9px"></i><i class="dot d4 sp" style="left: 12.2%; top: 48px; width: 6px; height: 6px"></i><i class="dot d3 sp" style="left: 23.5%; top: 18px; width: 8px; height: 8px"></i><i class="dot d5 sp" style="left: 25.0%; top: 46px; width: 6px; height: 6px"></i><i class="dot d1 sp" style="left: 38.8%; top: 46px; width: 8px; height: 8px"></i><i class="dot d2 sp" style="left: 50.4%; top: 18px; width: 6px; height: 6px"></i><i class="dot d1 sp" style="left: 51.6%; top: 24px; width: 10px; height: 10px"></i><i class="dot d4 sp" style="left: 63.4%; top: 46px; width: 8px; height: 8px"></i><i class="dot d3 sp" style="left: 64.4%; top: 17px; width: 6px; height: 6px"></i><i class="dot d0 sp" style="left: 88.4%; top: 14px; width: 8px; height: 8px"></i><i class="dot d2 sp" style="left: 90.0%; top: 22px; width: 6px; height: 6px"></i><a class="nd" href="/new/doors/" style="left: 4.50%"><span class="nb" style="top: 32px"><img src="/assets/img/door-small.png" alt="" style="width: 34px; height: 56px; display: block"></span><span class="nl">Doors</span></a><a class="nd been" href="/new/thinking/" style="left: 17.50%"><span class="nb" style="top: 31px"><i class="dot d0"></i><svg class="ring" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M33 4 C 14 2, 3 17, 5 32 C 7 49, 23 57, 37 54 C 52 50, 58 36, 54 22 C 50 9, 38 3, 25 7" stroke="#3B3B34" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="nl">Start</span></a><a class="nd been" href="/new/thinking/memory/" style="left: 30.50%"><span class="nb" style="top: 37px"><i class="dot d1"></i><svg class="ring" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M33 4 C 14 2, 3 17, 5 32 C 7 49, 23 57, 37 54 C 52 50, 58 36, 54 22 C 50 9, 38 3, 25 7" stroke="#3B3B34" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="nl">Memory</span></a><a class="nd been" href="/new/thinking/persistence/" style="left: 43.50%"><span class="nb" style="top: 29px"><i class="dot d2"></i><svg class="ring" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M33 4 C 14 2, 3 17, 5 32 C 7 49, 23 57, 37 54 C 52 50, 58 36, 54 22 C 50 9, 38 3, 25 7" stroke="#3B3B34" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="nl">Persistence</span></a><a class="nd been" href="/new/thinking/judgment/" style="left: 56.50%"><span class="nb" style="top: 36px"><i class="dot d3"></i><svg class="ring" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M33 4 C 14 2, 3 17, 5 32 C 7 49, 23 57, 37 54 C 52 50, 58 36, 54 22 C 50 9, 38 3, 25 7" stroke="#3B3B34" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="nl">Judgment</span></a><a class="nd been" href="/new/thinking/creativity/" style="left: 69.50%"><span class="nb" style="top: 31px"><i class="dot d4"></i><svg class="ring" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M33 4 C 14 2, 3 17, 5 32 C 7 49, 23 57, 37 54 C 52 50, 58 36, 54 22 C 50 9, 38 3, 25 7" stroke="#3B3B34" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="nl">Creativity</span></a><a class="nd here" href="/new/thinking/lookout/" aria-current="page" style="left: 82.50%"><span class="nb" style="top: 13px"><i class="dot d5"></i><svg class="ring" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M33 4 C 14 2, 3 17, 5 32 C 7 49, 23 57, 37 54 C 52 50, 58 36, 54 22 C 50 9, 38 3, 25 7" stroke="#3B3B34" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="nl">Lookout</span></a><a class="nd" href="/new/doors/" style="left: 95.50%"><span class="nb" style="top: 32px"><img src="/assets/img/door-small.png" alt="" style="width: 34px; height: 56px; display: block"></span><span class="nl">Doors</span></a>
+</div></nav>
+<main style="padding-top: 26px">
+<p class="eb">Lookout</p>
+<h1 class="h">Look back.<br>What do you see?</h1>
+<div class="lead"><div class="txt">
+<p class="p">You made it to the top. Catch your breath, and let’s look at where you’ve been.</p>
+<p class="p">None of this means you have to stop using AI, or start. Where to use it, and where to leave it out, is something each of us can decide on purpose.</p>
+</div>
+<img class="art" style="margin: -60px auto 0; max-width: 300px" src="/assets/img/art-lookout.webp" alt="Small green figure standing on a big rock, looking out"></div>
+
+<section class="ask">
+<h2 class="hand" style="font-size: 36px">One last walk through the kitchen</h2>
+<p class="q" style="font-size: 17px; margin: 6px 0 0; max-width: none">Close your eyes and walk in. Go past the sink, the stove, the fridge, and the table. <b>What’s at each one, and what does it stand for?</b> If one is missing, give it a little time before you look.</p>
+<div class="spots">
+<div class="spot lit"><i class="dot d1"></i><b>1. Sink</b><input class="in" type="text" aria-label="What’s at the sink, and what does it stand for?" value="{{ r1 }}" onChange="{{ typeR1 }}" placeholder="?"><sc-if value="{{ looked }}"><span class="sn" style="margin-top: 8px">Memory</span><span class="ss">{{ say1 }}</span></sc-if></div>
+<div class="spot lit"><i class="dot d2"></i><b>2. Stove</b><input class="in" type="text" aria-label="What’s at the stove, and what does it stand for?" value="{{ r2 }}" onChange="{{ typeR2 }}" placeholder="?"><sc-if value="{{ looked }}"><span class="sn" style="margin-top: 8px">Persistence</span><span class="ss">{{ say2 }}</span></sc-if></div>
+<div class="spot lit"><i class="dot d3"></i><b>3. Fridge</b><input class="in" type="text" aria-label="What’s at the fridge, and what does it stand for?" value="{{ r3 }}" onChange="{{ typeR3 }}" placeholder="?"><sc-if value="{{ looked }}"><span class="sn" style="margin-top: 8px">Judgment</span><span class="ss">{{ say3 }}</span></sc-if></div>
+<div class="spot lit"><i class="dot d4"></i><b>4. Table</b><input class="in" type="text" aria-label="What’s at the table, and what does it stand for?" value="{{ r4 }}" onChange="{{ typeR4 }}" placeholder="?"><sc-if value="{{ looked }}"><span class="sn" style="margin-top: 8px">Creativity</span><span class="ss">{{ say4 }}</span></sc-if></div>
+</div>
+<sc-if value="{{ notLooked }}"><button class="act" onClick="{{ look }}">Turn on the lights</button></sc-if><sc-if value="{{ looked }}"><p class="q" style="font-size: 17px; margin: 0; max-width: none">How’d you do? If a few of them stuck, that’s your own memory at work. Try walking through again tomorrow and see who’s still in there.</p></sc-if>
+</section>
+
+<section class="ask">
+<h2 class="hand" style="font-size: 36px">What you said along the way</h2>
+<sc-if value="{{ noNotes }}"><p class="q" style="font-size: 17px; margin: 6px 0 0; max-width: none">Nothing here yet. As you go through the stops, the things you write will show up here. <a href="/new/thinking/">Go back to the start</a></p></sc-if>
+<sc-if value="{{ hasNotes }}"><p class="q" style="font-size: 17px; margin: 6px 0 16px; max-width: none">These are all yours. <b>Does anything surprise you? Would you change any of it now?</b></p>
+<div class="cards"><sc-for list="{{ trips }}" as="t"><div class="trip"><h3><i class="{{ t.dot }}"></i>{{ t.name }}</h3><sc-for list="{{ t.notes }}" as="n"><div class="note"><p class="nq">{{ n.q }}</p><p class="na">{{ n.a }}</p></div></sc-for></div></sc-for></div></sc-if>
+</section>
+
+<section class="ask"><div class="pair" style="margin-top: 0">
+<div class="pa"><h2 class="hand" style="font-size: 36px">Say it in 30 seconds</h2>
+<p class="q" style="font-size: 17px; margin: 6px 0 14px">A friend asks what you’ve been up to. What would you tell them about all this? Try it out loud first. Then write down the part you’d want to remember.</p>
+<textarea class="in" rows="4" style="width: 100%; resize: vertical" aria-label="What you’d tell a friend" value="{{ thirty }}" onChange="{{ typeThirty }}" placeholder="So, I’ve been thinking about…"></textarea></div>
+<div class="pb card"><h2 class="hand" style="font-size: 32px">Now go outside</h2>
+<p class="q" style="font-size: 17px; margin: 6px 0 14px">Find one question about the place you’re in that nobody there can answer. Don’t look it up. Just carry it around for a while.</p>
+<label class="lab" for="out">When you get back: what was your question?</label><input class="in" id="out" type="text" style="width: 100%" value="{{ outside }}" onChange="{{ typeOutside }}" placeholder="Why does that one tree…"></div>
+</div></section>
+
+<section class="ask">
+<div class="keepit" style="margin-top: 0"><h2 class="hand" style="font-size: 36px">Take it with you</h2>
+<p class="q" style="font-size: 17px; margin: 6px 0 0; max-width: none">Here’s everything you wrote, on one page. Keep it for yourself, or bring it to a workshop or a conversation.</p>
+<div class="row"><button class="act on" onClick="{{ download }}">Download my page</button><button class="act" onClick="{{ print }}">Print it</button><span class="know" aria-live="polite">{{ saidSo }}</span></div></div>
+</section>
+
+<section class="ask">
+<h2 class="hand" style="font-size: 36px">Want to keep going?</h2>
+<div class="try"><button class="tryh" onClick="{{ t_dig }}" aria-expanded="{{ o_dig }}"><span style="flex: 999 1 300px; min-width: 0; text-align: left"><span class="hand" style="display: block">Explore the research with an AI</span><span class="know" style="display: block">This prompt asks an AI to think with you and leave the conclusions to you.</span></span><span class="pill">{{ l_dig }}</span></button>
+<sc-if value="{{ o_dig }}"><div class="tryb"><p class="q">Copy this into any AI you use. It works best with one that can search the web.</p><div class="prompt">{{ prompt }}</div><div class="row"><button class="act" onClick="{{ copyPrompt }}">Copy the prompt</button><sc-if value="{{ copyMsg }}"><span class="know">{{ copyMsg }}</span></sc-if></div></div></sc-if></div>
+<div class="try"><button class="tryh" onClick="{{ t_read }}" aria-expanded="{{ o_read }}"><span style="flex: 999 1 300px; min-width: 0; text-align: left"><span class="hand" style="display: block">Read one of the writers we learned from</span><span class="know" style="display: block">Both have been thinking about these questions for a long time.</span></span><span class="pill">{{ l_read }}</span></button>
+<sc-if value="{{ o_read }}"><div class="tryb"><p style="margin: 0; font-size: 16px; font-weight: 700; line-height: 1.5"><a href="https://calnewport.com/the-good-thing-about-hard-things/">Cal Newport, "The Good Thing About Hard Things"</a></p><p class="know" style="margin-bottom: 14px">On why it matters to keep doing difficult mental work.</p><p style="margin: 0; font-size: 16px; font-weight: 700; line-height: 1.5"><a href="https://www.newcartographies.com/p/a-brief-history-of-educational-machinery">Nicholas Carr, "A Brief History of Educational Machinery"</a></p><p class="know">On the technologies that were each supposed to replace the classroom.</p></div></sc-if></div>
+</section>
+</main>
+<svg class="hills" aria-hidden="true" viewBox="0 0 1200 70" preserveAspectRatio="none" fill="none"><path d="M0 52 C 90 44, 150 60, 250 50 C 330 42, 360 24, 400 14 C 410 18, 418 26, 428 28 C 446 16, 462 6, 474 4 C 492 16, 506 34, 530 42 C 600 60, 690 40, 770 48 C 800 51, 806 34, 822 35 C 838 38, 828 56, 814 51 C 804 45, 880 38, 960 47 C 1040 56, 1110 42, 1200 50" stroke="#3B3B34" stroke-width="1.5" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
+<nav aria-label="Back and forward" class="foot">
+<div><a class="fbn" href="/new/thinking/creativity/"><span class="go bk"><img class="sg" src="/assets/img/signpost.png" alt=""><b>Creativity</b></span></a></div>
+<div><a class="fbn" href="/new/doors/"><span class="go"><b>Doors</b><img class="sg" src="/assets/img/door.png" alt=""></span></a></div>
+</nav>
+</div>
+</div>
+</div>
+<script src="/assets/journey.js"></script>
+<script>
+class Component extends DCLogic {
+renderVals() {
+var self = this, s = this.state || {}, saved = {};
+try { saved = JSON.parse(localStorage.getItem('greentime-thinking') || '{}'); } catch (e) {}
+var a = Object.assign({}, saved, s);
+var prompt = "I want to explore how using AI may affect the way people think. I'm starting with four areas: memory, persistence, judgment, and creativity. Please be a thinking partner and help me reach my own conclusions.\n\n1. First, ask which of the four I care about most and what I've noticed in my own life or work. Wait for my answer.\n2. Then take me through the research on that area, one study at a time. Tell me what the researchers did, what they found, how strong the evidence is, and where I can read it. If you can't confirm that a study is real, say so.\n3. Include at least one finding that points the other way.\n4. After each study, ask me one question before you go on.\n5. At the end, ask me to sum up what I think now, in my own words, before you add anything.";
+function set(o) { return function () { self.setState(o); }; }
+function keep(o) {
+self.setState(o);
+try {
+var all = JSON.parse(localStorage.getItem('greentime-thinking') || '{}');
+localStorage.setItem('greentime-thinking', JSON.stringify(Object.assign(all, o)));
+} catch (e) {}
+}
+function typed(k) { return function (e) { var o = {}; o[k] = e.target.value; keep(o); }; }
+function has(x) { return String(x || '').trim(); }
+function trip(name, dot, list) { return { name: name, dot: 'dot d' + dot, notes: list.filter(function (n) { return has(n[1]); }).map(function (n) { return { q: n[0], a: String(n[1]).trim() }; }) }; }
+var names = ['', 'Memory', 'Persistence', 'Judgment', 'Creativity'], whys = a.whys || {};
+var asks = ['', 'What do you always want to have in your own head?', 'What\'s something hard you\'re glad you stuck with?', 'When did you know something wasn\'t right, even though it looked fine?', 'What do you make or think up that feels like you?'];
+var trips = [
+trip('Start', 0, [['What you\'re most concerned about losing', names[a.pick || 0]], [asks[a.pick || 0], whys[a.pick || 0]]]),
+trip('Memory', 1, [['Whose kitchen is it?', a.kitchen], ['What\'s the elephant doing in the sink?', a.elephant]]),
+trip('Persistence', 2, [['A struggle you want to keep', a.keepMine], ['One you\'re happy to hand off', a.handMine], ['What\'s the mule doing on the stove?', a.mule]]),
+trip('Judgment', 3, [['A subject where you\'d ask somebody who knows', a.askWho], ['What\'s the judge doing in the fridge?', a.judge]]),
+trip('Creativity', 4, [['Your favorite birthday idea', a.keepIdea], ['How you\'d make it just for them', a.riff], ['What you noticed', a.noticed], ['A little better, but more the same?', a.same], ['What color is the paint?', a.paint]])
+].filter(function (t) { return t.notes.length; });
+function esc(x) { return String(x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+function page() {
+var all = trips.concat([trip('Lookout', 5, [['What you\'d tell a friend', a.thirty], ['The question you found outside', a.outside]])]).filter(function (t) { return t.notes.length; });
+return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>My notes: Protecting human thinking</title><style>body{max-width:720px;margin:32px auto;padding:0 24px;font:15px/1.5 "Open Sans",Arial,sans-serif;color:#333}h1{margin:0;color:#2A7B4E;font-size:26px}h2{margin:18px 0 6px;padding-top:12px;border-top:1px solid #D6DDC6;color:#465E30;font-size:17px}div{margin:0 0 8px;break-inside:avoid}span{display:block;font-size:13px;color:#5E5E52}b{font-weight:600;white-space:pre-line;overflow-wrap:anywhere}footer{margin-top:22px;font-size:12px;color:#5E5E52}main{columns:2;column-gap:36px}section{margin-bottom:14px}h2{break-after:avoid;margin-top:0}@media(max-width:560px){main{columns:1}}@page{margin:14mm}@media print{body{margin:0 auto;padding:0}}</style></head><body><h1>Protecting human thinking</h1><p style="margin:4px 0 0">My notes from the journey</p>' +
+(all.length ? '' : '<p>Nothing written down yet.</p>') +
+'<main style="margin-top:18px">' + all.map(function (t) { return '<section><h2>' + t.name + '</h2>' + t.notes.map(function (n) { return '<div><span>' + esc(n.q) + '</span><b>' + esc(n.a) + '</b></div>'; }).join('') + '</section>'; }).join('') + '</main>' +
+'<footer>Greentime.ai</footer></body></html>';
+}
+var pics = ['', a.elephant ? 'An elephant: ' + a.elephant : 'An elephant', a.mule ? 'A mule: ' + a.mule : 'A mule', a.judge ? 'A judge: ' + a.judge : 'A judge', a.paint ? 'Wet paint: ' + a.paint : 'Wet paint'];
+var out = {
+looked: !!s.looked, notLooked: !s.looked, look: set({ looked: true }),
+trips: trips, hasNotes: trips.length > 0, noNotes: trips.length === 0,
+thirty: a.thirty || '', typeThirty: typed('thirty'), outside: a.outside || '', typeOutside: typed('outside'),
+saidSo: s.saidSo || '',
+download: function () {
+try {
+var link = document.createElement('a'), url = URL.createObjectURL(new Blob([page()], { type: 'text/html' }));
+link.href = url; link.download = 'my-thinking-notes.html'; document.body.appendChild(link); link.click(); link.remove();
+setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+self.setState({ saidSo: 'Look for my-thinking-notes in your downloads.' });
+} catch (e) { self.setState({ saidSo: 'That didn\'t work here. Try printing it.' }); }
+},
+print: function () {
+var f = document.createElement('iframe');
+f.setAttribute('aria-hidden', 'true'); f.style.cssText = 'position:fixed;width:0;height:0;border:0;right:0;bottom:0';
+f.onload = function () { try { f.contentWindow.focus(); f.contentWindow.print(); } catch (e) { self.setState({ saidSo: 'Printing is blocked here. Try the download.' }); } setTimeout(function () { f.remove(); }, 60000); };
+f.srcdoc = page(); document.body.appendChild(f);
+},
+prompt: prompt, copyMsg: s.copyMsg || '',
+copyPrompt: function () {
+function no() { self.setState({ copyMsg: 'Copying is blocked here. Select the text above and copy it.' }); }
+try { navigator.clipboard.writeText(prompt).then(function () { self.setState({ copyMsg: 'Copied.' }); }, no); } catch (e) { no(); }
+}
+};
+[1, 2, 3, 4].forEach(function (n) {
+out['r' + n] = s['r' + n] || ''; out['say' + n] = pics[n];
+out['typeR' + n] = function (e) { var o = {}; o['r' + n] = e.target.value; self.setState(o); };
+});
+['dig', 'read'].forEach(function (k) {
+var o = !!s['o_' + k], c = {}; c['o_' + k] = !o;
+out['o_' + k] = o; out['l_' + k] = o ? 'Close' : 'Open'; out['t_' + k] = set(c);
+});
+return out;
+}
+}
+startPage(Component, document.getElementById("page"));
+</script>
+</body>
+</html>

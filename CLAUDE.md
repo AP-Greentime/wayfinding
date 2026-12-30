@@ -10,6 +10,9 @@ The source for Greentime's AI Wayfinding site (https://wayfinding.greentime.ai).
 - `public/assets/site.css`: shared styles. Brand: paper #F9F2DC, green #2A7B4E, forest #465E30, gold #E6CA4B, Open Sans with Caveat for handwritten accents.
 - `public/assets/img/`: Greentime watercolor art, resized for the web.
 
+- `public/new/`: the December 2026 rebuild, live for review and hidden from search engines (`noindex`). Landing page, five doors (`doors/`), and the journey "Protecting human thinking" (`thinking/`, one folder per stop). When Andrew and Michael both approve, move it to the root: replace `/new/` with `/` in the links and remove the `noindex` line.
+- `public/assets/journey.js`: runs the rebuilt pages. What people type is saved in their own browser only, so the Lookout can give it back. Nothing is sent.
+
 ## Rules
 
 - Every page has a way back to www.greentime.ai (the Wix site keeps Home, About, Work with us, and Contact).
