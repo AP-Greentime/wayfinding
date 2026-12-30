@@ -9,7 +9,7 @@ The source for Greentime's AI Wayfinding site (https://wayfinding.greentime.ai).
 - `public/thinking/`: the journey "Protecting human thinking," one folder per stop: start (`index.html`), memory, persistence, judgment, creativity, and lookout.
 - `public/assets/journey.js`: runs the journey pages. What people type is saved in their own browser only, so the Lookout can give it back. Nothing is sent.
 - `public/_redirects`: forwards the old review address, `/new/`, to the site.
-- The version from before the December 30, 2026 rebuild is saved as the git tag `before-december-rebuild`.
+- The version from before the December 30, 2026 rebuild is commit `f13cd72` in the history.
 - `public/assets/site.css`: styles for the 404 page. The other pages carry their own styles. Brand: paper #F9F2DC, green #2A7B4E, forest #465E30, gold #E6CA4B, Open Sans with Caveat for handwritten accents.
 - `public/assets/img/`: Greentime watercolor art, resized for the web.
 
